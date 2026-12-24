@@ -1,6 +1,5 @@
 node_modules/
 dist/
 public/engine/
-public/models/sizes.json
 *.log
 .DS_Store

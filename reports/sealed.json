@@ -1,0 +1,9440 @@
+{
+ "all": {
+  "pages": 280,
+  "shapes": 2458,
+  "found": 2387,
+  "mixed": 23,
+  "invented": 62,
+  "missed": 48,
+  "right": 206,
+  "groundSeen": 0.9842394648997451,
+  "groundTrue": 0.9939547833877141,
+  "judged": 260,
+  "same": 241,
+  "kinds": {
+   "face": [
+    260,
+    255
+   ],
+   "house": [
+    260,
+    251
+   ],
+   "star": [
+    989,
+    967
+   ],
+   "mushroom": [
+    418,
+    407
+   ],
+   "zigzag": [
+    531,
+    507
+   ]
+  },
+  "mix": {
+   "zigzag as star": 7,
+   "mushroom as zigzag": 5,
+   "house as star": 3,
+   "star as zigzag": 3,
+   "face as mushroom": 2,
+   "house as face": 1,
+   "mushroom as star": 2
+  },
+  "inv": {
+   "star": 31,
+   "zigzag": 21,
+   "house": 2,
+   "mushroom": 8
+  },
+  "seconds": 0.47
+ },
+ "moods": {
+  "tidy": "177/182 found, 1 mixed up, 7 invented, 15/20 pages fully right",
+  "messy": "172/173 found, 1 mixed up, 3 invented, 16/20 pages fully right",
+  "touching": "168/173 found, 1 mixed up, 6 invented, 15/20 pages fully right",
+  "lined": "162/166 found, 1 mixed up, 7 invented, 14/20 pages fully right",
+  "grid": "186/189 found, 1 mixed up, 5 invented, 14/20 pages fully right",
+  "shadow": "163/168 found, 1 mixed up, 3 invented, 15/20 pages fully right",
+  "dark": "177/181 found, 2 mixed up, 3 invented, 15/20 pages fully right",
+  "tilt": "190/194 found, 0 mixed up, 5 invented, 15/20 pages fully right",
+  "blur": "176/178 found, 1 mixed up, 1 invented, 17/20 pages fully right",
+  "pencil": "170/177 found, 3 mixed up, 1 invented, 14/20 pages fully right",
+  "small": "168/185 found, 8 mixed up, 8 invented, 9/20 pages fully right",
+  "crowded": "320/333 found, 3 mixed up, 7 invented, 12/20 pages fully right",
+  "doodles": "158/159 found, 0 mixed up, 6 invented, 15/20 pages fully right",
+  "blank": "0/0 found, 0 mixed up, 0 invented, 20/20 pages fully right"
+ },
+ "rows": [
+  {
+   "file": "000-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8170,
+   "groundFound": 8170,
+   "groundSaid": 8808,
+   "groundRight": 8808,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "001-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8276,
+   "groundFound": 8276,
+   "groundSaid": 9220,
+   "groundRight": 9215,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "002-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8207,
+   "groundFound": 8201,
+   "groundSaid": 8813,
+   "groundRight": 8769,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "003-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4086,
+   "groundFound": 4080,
+   "groundSaid": 4786,
+   "groundRight": 4782,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "004-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ]
+   },
+   "true": 3,
+   "found": 3,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star",
+    "zigzag"
+   ],
+   "groundTrue": 19466,
+   "groundFound": 17817,
+   "groundSaid": 19428,
+   "groundRight": 19427,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "005-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9588,
+   "groundFound": 9588,
+   "groundSaid": 10981,
+   "groundRight": 10979,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "006-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "house"
+   ],
+   "groundTrue": 9868,
+   "groundFound": 9835,
+   "groundSaid": 10598,
+   "groundRight": 10496,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "007-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4125,
+   "groundFound": 4125,
+   "groundSaid": 4715,
+   "groundRight": 4715,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "008-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 13,
+   "found": 12,
+   "mixed": [
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 5090,
+   "groundFound": 5044,
+   "groundSaid": 7330,
+   "groundRight": 7281,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "009-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6233,
+   "groundFound": 6233,
+   "groundSaid": 6388,
+   "groundRight": 6387,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "010-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3195,
+   "groundFound": 3172,
+   "groundSaid": 4108,
+   "groundRight": 4054,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "011-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     4
+    ],
+    "zigzag": [
+     6,
+     4
+    ],
+    "mushroom": [
+     4,
+     3
+    ]
+   },
+   "true": 17,
+   "found": 13,
+   "mixed": [
+    "mushroom as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 9507,
+   "groundFound": 9507,
+   "groundSaid": 10103,
+   "groundRight": 10103,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "012-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4971,
+   "groundFound": 4416,
+   "groundSaid": 5111,
+   "groundRight": 5097,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "013-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "014-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6884,
+   "groundFound": 6849,
+   "groundSaid": 7417,
+   "groundRight": 7417,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "015-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     3,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 7,
+   "mixed": [
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 5660,
+   "groundFound": 5660,
+   "groundSaid": 7210,
+   "groundRight": 7160,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "016-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5275,
+   "groundFound": 5175,
+   "groundSaid": 5548,
+   "groundRight": 5522,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "017-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     1
+    ],
+    "zigzag": [
+     4,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 6,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 8363,
+   "groundFound": 8340,
+   "groundSaid": 9881,
+   "groundRight": 9881,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "018-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2431,
+   "groundFound": 2397,
+   "groundSaid": 2961,
+   "groundRight": 2897,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "019-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10452,
+   "groundFound": 10452,
+   "groundSaid": 12236,
+   "groundRight": 12235,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "020-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8297,
+   "groundFound": 8263,
+   "groundSaid": 9312,
+   "groundRight": 9312,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "021-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4840,
+   "groundFound": 4827,
+   "groundSaid": 5446,
+   "groundRight": 5429,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "022-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [
+    "mushroom"
+   ],
+   "groundTrue": 5308,
+   "groundFound": 4599,
+   "groundSaid": 7860,
+   "groundRight": 7811,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "023-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7720,
+   "groundFound": 7705,
+   "groundSaid": 7716,
+   "groundRight": 7649,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "024-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 3798,
+   "groundFound": 3748,
+   "groundSaid": 4315,
+   "groundRight": 4315,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "025-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     4,
+     4
+    ]
+   },
+   "true": 16,
+   "found": 16,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 18222,
+   "groundFound": 18171,
+   "groundSaid": 18427,
+   "groundRight": 18376,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "026-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 11733,
+   "groundFound": 11660,
+   "groundSaid": 12414,
+   "groundRight": 12332,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "027-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "028-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "mushroom": [
+     1,
+     0
+    ]
+   },
+   "true": 7,
+   "found": 5,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star"
+   ],
+   "groundTrue": 9292,
+   "groundFound": 9292,
+   "groundSaid": 10396,
+   "groundRight": 10101,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "029-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5551,
+   "groundFound": 5551,
+   "groundSaid": 6026,
+   "groundRight": 5978,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "030-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star"
+   ],
+   "groundTrue": 8237,
+   "groundFound": 8174,
+   "groundSaid": 8502,
+   "groundRight": 8453,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "031-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 12160,
+   "groundFound": 11326,
+   "groundSaid": 12156,
+   "groundRight": 12156,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "032-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4817,
+   "groundFound": 4817,
+   "groundSaid": 5809,
+   "groundRight": 5723,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "033-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3644,
+   "groundFound": 3644,
+   "groundSaid": 4386,
+   "groundRight": 4386,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "034-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6913,
+   "groundFound": 6847,
+   "groundSaid": 8568,
+   "groundRight": 8476,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "035-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4713,
+   "groundFound": 4669,
+   "groundSaid": 6126,
+   "groundRight": 6086,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "036-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4956,
+   "groundFound": 4914,
+   "groundSaid": 6482,
+   "groundRight": 6386,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "037-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 11173,
+   "groundFound": 11173,
+   "groundSaid": 11682,
+   "groundRight": 11594,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "038-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 6789,
+   "groundFound": 6443,
+   "groundSaid": 7311,
+   "groundRight": 7311,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "039-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     9,
+     9
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     4,
+     4
+    ]
+   },
+   "true": 18,
+   "found": 18,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 12865,
+   "groundFound": 12850,
+   "groundSaid": 13508,
+   "groundRight": 13468,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "040-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 5800,
+   "groundFound": 5797,
+   "groundSaid": 7081,
+   "groundRight": 7081,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "041-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "042-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 10,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star"
+   ],
+   "groundTrue": 6631,
+   "groundFound": 6631,
+   "groundSaid": 8255,
+   "groundRight": 8237,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "043-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5137,
+   "groundFound": 5137,
+   "groundSaid": 6344,
+   "groundRight": 6342,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "044-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 10,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 4462,
+   "groundFound": 4292,
+   "groundSaid": 4770,
+   "groundRight": 4639,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "045-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 4,
+   "found": 4,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7361,
+   "groundFound": 7361,
+   "groundSaid": 8250,
+   "groundRight": 8226,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "046-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7288,
+   "groundFound": 7288,
+   "groundSaid": 8580,
+   "groundRight": 8580,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "047-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2887,
+   "groundFound": 2887,
+   "groundSaid": 3397,
+   "groundRight": 3397,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "048-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     0
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 10,
+   "mixed": [],
+   "invented": [
+    "mushroom"
+   ],
+   "groundTrue": 5913,
+   "groundFound": 5908,
+   "groundSaid": 7316,
+   "groundRight": 7255,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "049-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 4456,
+   "groundFound": 4456,
+   "groundSaid": 5141,
+   "groundRight": 5138,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "050-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ]
+   },
+   "true": 3,
+   "found": 3,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10505,
+   "groundFound": 10444,
+   "groundSaid": 13860,
+   "groundRight": 13808,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "051-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [
+    "house as star"
+   ],
+   "invented": [],
+   "groundTrue": 7607,
+   "groundFound": 7163,
+   "groundSaid": 7265,
+   "groundRight": 7219,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "052-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     1
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 4,
+   "mixed": [
+    "star as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 10089,
+   "groundFound": 10089,
+   "groundSaid": 11788,
+   "groundRight": 11788,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "053-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     8,
+     8
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 17,
+   "found": 17,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5142,
+   "groundFound": 4766,
+   "groundSaid": 6146,
+   "groundRight": 5951,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "054-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 8628,
+   "groundFound": 8022,
+   "groundSaid": 9114,
+   "groundRight": 9101,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "055-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "056-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6581,
+   "groundFound": 6581,
+   "groundSaid": 7620,
+   "groundRight": 7620,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "057-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2907,
+   "groundFound": 2907,
+   "groundSaid": 3474,
+   "groundRight": 3462,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "058-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9428,
+   "groundFound": 9420,
+   "groundSaid": 10789,
+   "groundRight": 10699,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "059-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4880,
+   "groundFound": 4880,
+   "groundSaid": 6030,
+   "groundRight": 5977,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "060-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6085,
+   "groundFound": 5983,
+   "groundSaid": 6662,
+   "groundRight": 6646,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "061-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5994,
+   "groundFound": 5983,
+   "groundSaid": 7154,
+   "groundRight": 7154,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "062-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 1807,
+   "groundFound": 1789,
+   "groundSaid": 2366,
+   "groundRight": 2285,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "063-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     4
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 12,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star"
+   ],
+   "groundTrue": 3319,
+   "groundFound": 3272,
+   "groundSaid": 4289,
+   "groundRight": 4251,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "064-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3603,
+   "groundFound": 3602,
+   "groundSaid": 5827,
+   "groundRight": 5780,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "065-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 13225,
+   "groundFound": 13224,
+   "groundSaid": 15097,
+   "groundRight": 15097,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "066-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4120,
+   "groundFound": 4120,
+   "groundSaid": 4736,
+   "groundRight": 4736,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "067-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     7,
+     7
+    ],
+    "zigzag": [
+     6,
+     6
+    ],
+    "mushroom": [
+     5,
+     5
+    ]
+   },
+   "true": 20,
+   "found": 20,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9027,
+   "groundFound": 9012,
+   "groundSaid": 10314,
+   "groundRight": 10179,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "068-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ]
+   },
+   "true": 4,
+   "found": 4,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9465,
+   "groundFound": 9416,
+   "groundSaid": 10525,
+   "groundRight": 10518,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "069-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "070-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     2
+    ],
+    "mushroom": [
+     2,
+     1
+    ]
+   },
+   "true": 12,
+   "found": 10,
+   "mixed": [
+    "mushroom as zigzag"
+   ],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 10382,
+   "groundFound": 10149,
+   "groundSaid": 11097,
+   "groundRight": 11075,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "071-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 15184,
+   "groundFound": 14996,
+   "groundSaid": 16227,
+   "groundRight": 16172,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "072-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5884,
+   "groundFound": 5884,
+   "groundSaid": 6391,
+   "groundRight": 6358,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "073-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 14930,
+   "groundFound": 14901,
+   "groundSaid": 16272,
+   "groundRight": 16247,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "074-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6725,
+   "groundFound": 6722,
+   "groundSaid": 8072,
+   "groundRight": 8072,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "075-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 11,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 8344,
+   "groundFound": 8293,
+   "groundSaid": 9289,
+   "groundRight": 9207,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "076-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3199,
+   "groundFound": 3198,
+   "groundSaid": 4676,
+   "groundRight": 4657,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "077-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4570,
+   "groundFound": 4496,
+   "groundSaid": 4845,
+   "groundRight": 4705,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "078-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4960,
+   "groundFound": 4942,
+   "groundSaid": 6860,
+   "groundRight": 6860,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "079-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 11582,
+   "groundFound": 11582,
+   "groundSaid": 11399,
+   "groundRight": 11399,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "080-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5943,
+   "groundFound": 5943,
+   "groundSaid": 7458,
+   "groundRight": 7458,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "081-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     8,
+     8
+    ],
+    "zigzag": [
+     5,
+     5
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 17,
+   "found": 17,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4070,
+   "groundFound": 3990,
+   "groundSaid": 5305,
+   "groundRight": 5302,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "082-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 10238,
+   "groundFound": 9803,
+   "groundSaid": 10635,
+   "groundRight": 10561,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "083-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "084-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3668,
+   "groundFound": 3583,
+   "groundSaid": 4439,
+   "groundRight": 4345,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "085-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4187,
+   "groundFound": 4186,
+   "groundSaid": 4406,
+   "groundRight": 4406,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "086-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6736,
+   "groundFound": 6686,
+   "groundSaid": 7656,
+   "groundRight": 7622,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "087-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [
+    "mushroom",
+    "mushroom",
+    "star"
+   ],
+   "groundTrue": 8525,
+   "groundFound": 6253,
+   "groundSaid": 7478,
+   "groundRight": 7478,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "088-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 13,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 17307,
+   "groundFound": 17306,
+   "groundSaid": 18509,
+   "groundRight": 18493,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "089-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6408,
+   "groundFound": 6401,
+   "groundSaid": 6770,
+   "groundRight": 6758,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "090-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 11,
+   "mixed": [
+    "mushroom as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 4852,
+   "groundFound": 4852,
+   "groundSaid": 5919,
+   "groundRight": 5913,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "091-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5747,
+   "groundFound": 5747,
+   "groundSaid": 6684,
+   "groundRight": 6679,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "092-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8048,
+   "groundFound": 7379,
+   "groundSaid": 10627,
+   "groundRight": 10593,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "093-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4788,
+   "groundFound": 4788,
+   "groundSaid": 5030,
+   "groundRight": 5022,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "094-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     0
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     1,
+     0
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 7,
+   "found": 5,
+   "mixed": [
+    "face as mushroom",
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 3178,
+   "groundFound": 3178,
+   "groundSaid": 4131,
+   "groundRight": 4131,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "095-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     9,
+     9
+    ],
+    "mushroom": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 17,
+   "found": 17,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8187,
+   "groundFound": 8165,
+   "groundSaid": 11100,
+   "groundRight": 10994,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "096-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7824,
+   "groundFound": 7823,
+   "groundSaid": 9706,
+   "groundRight": 9525,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "097-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "098-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4758,
+   "groundFound": 4758,
+   "groundSaid": 5253,
+   "groundRight": 5249,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "099-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9812,
+   "groundFound": 9812,
+   "groundSaid": 11603,
+   "groundRight": 11511,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "100-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 13725,
+   "groundFound": 13724,
+   "groundSaid": 14729,
+   "groundRight": 14725,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "101-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9081,
+   "groundFound": 9074,
+   "groundSaid": 10686,
+   "groundRight": 10613,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "102-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3130,
+   "groundFound": 3130,
+   "groundSaid": 4087,
+   "groundRight": 4081,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "103-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3910,
+   "groundFound": 3910,
+   "groundSaid": 4387,
+   "groundRight": 4387,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "104-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10341,
+   "groundFound": 10337,
+   "groundSaid": 11033,
+   "groundRight": 11033,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "105-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2469,
+   "groundFound": 2469,
+   "groundSaid": 3024,
+   "groundRight": 3007,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "106-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4052,
+   "groundFound": 4052,
+   "groundSaid": 6241,
+   "groundRight": 6238,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "107-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6204,
+   "groundFound": 6204,
+   "groundSaid": 5858,
+   "groundRight": 5858,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "108-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8024,
+   "groundFound": 8024,
+   "groundSaid": 10426,
+   "groundRight": 10405,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "109-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     5,
+     5
+    ]
+   },
+   "true": 17,
+   "found": 17,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5874,
+   "groundFound": 5866,
+   "groundSaid": 7523,
+   "groundRight": 7520,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "110-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9560,
+   "groundFound": 9415,
+   "groundSaid": 11704,
+   "groundRight": 11643,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "111-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "112-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 8833,
+   "groundFound": 8517,
+   "groundSaid": 9028,
+   "groundRight": 9005,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "113-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5894,
+   "groundFound": 5894,
+   "groundSaid": 6495,
+   "groundRight": 6486,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "114-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8269,
+   "groundFound": 8265,
+   "groundSaid": 9940,
+   "groundRight": 9846,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "115-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4579,
+   "groundFound": 4579,
+   "groundSaid": 5315,
+   "groundRight": 5312,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "116-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2313,
+   "groundFound": 2313,
+   "groundSaid": 3413,
+   "groundRight": 3397,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "117-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6884,
+   "groundFound": 6833,
+   "groundSaid": 7563,
+   "groundRight": 7481,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "118-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10699,
+   "groundFound": 10661,
+   "groundSaid": 13468,
+   "groundRight": 13412,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "119-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 12,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5684,
+   "groundFound": 5684,
+   "groundSaid": 6472,
+   "groundRight": 6409,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "120-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4483,
+   "groundFound": 4461,
+   "groundSaid": 6528,
+   "groundRight": 6419,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "121-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 4,
+   "found": 4,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9338,
+   "groundFound": 9338,
+   "groundSaid": 9456,
+   "groundRight": 9456,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "122-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 1681,
+   "groundFound": 1681,
+   "groundSaid": 2205,
+   "groundRight": 2200,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "123-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     10,
+     10
+    ],
+    "mushroom": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 18,
+   "found": 18,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6619,
+   "groundFound": 6389,
+   "groundSaid": 7127,
+   "groundRight": 7118,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "124-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5189,
+   "groundFound": 5189,
+   "groundSaid": 6124,
+   "groundRight": 6096,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "125-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "126-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7683,
+   "groundFound": 7564,
+   "groundSaid": 8050,
+   "groundRight": 7954,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "127-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2869,
+   "groundFound": 2869,
+   "groundSaid": 3424,
+   "groundRight": 3415,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "128-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9583,
+   "groundFound": 9567,
+   "groundSaid": 11331,
+   "groundRight": 11331,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "129-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3984,
+   "groundFound": 3984,
+   "groundSaid": 4442,
+   "groundRight": 4437,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "130-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7340,
+   "groundFound": 7267,
+   "groundSaid": 7892,
+   "groundRight": 7881,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "131-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4542,
+   "groundFound": 4531,
+   "groundSaid": 5791,
+   "groundRight": 5377,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "132-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 8,
+   "mixed": [
+    "mushroom as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 6911,
+   "groundFound": 6879,
+   "groundSaid": 7644,
+   "groundRight": 7494,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "133-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2563,
+   "groundFound": 2502,
+   "groundSaid": 3133,
+   "groundRight": 2934,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "134-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3662,
+   "groundFound": 3652,
+   "groundSaid": 6176,
+   "groundRight": 5968,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "135-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3157,
+   "groundFound": 3122,
+   "groundSaid": 3251,
+   "groundRight": 3213,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "136-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3148,
+   "groundFound": 3148,
+   "groundSaid": 3700,
+   "groundRight": 3700,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "137-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "mushroom": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 12981,
+   "groundFound": 12875,
+   "groundSaid": 14473,
+   "groundRight": 14428,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "138-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7595,
+   "groundFound": 7593,
+   "groundSaid": 8325,
+   "groundRight": 8319,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "139-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "140-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4260,
+   "groundFound": 4260,
+   "groundSaid": 4527,
+   "groundRight": 4527,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "141-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4577,
+   "groundFound": 4577,
+   "groundSaid": 5164,
+   "groundRight": 5023,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "142-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4158,
+   "groundFound": 4158,
+   "groundSaid": 5250,
+   "groundRight": 5177,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "143-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7531,
+   "groundFound": 7524,
+   "groundSaid": 10274,
+   "groundRight": 10242,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "144-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4049,
+   "groundFound": 3685,
+   "groundSaid": 4287,
+   "groundRight": 4269,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "145-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4243,
+   "groundFound": 4243,
+   "groundSaid": 4862,
+   "groundRight": 4857,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "146-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 4719,
+   "groundFound": 4402,
+   "groundSaid": 5297,
+   "groundRight": 5271,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "147-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5296,
+   "groundFound": 5291,
+   "groundSaid": 6277,
+   "groundRight": 6263,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "148-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4033,
+   "groundFound": 4033,
+   "groundSaid": 6683,
+   "groundRight": 6671,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "149-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 11,
+   "found": 10,
+   "mixed": [
+    "star as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 3738,
+   "groundFound": 3708,
+   "groundSaid": 3402,
+   "groundRight": 3401,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "150-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 3793,
+   "groundFound": 3793,
+   "groundSaid": 5023,
+   "groundRight": 5023,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "151-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "mushroom": [
+     3,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [
+    "mushroom"
+   ],
+   "groundTrue": 19430,
+   "groundFound": 17467,
+   "groundSaid": 20435,
+   "groundRight": 20346,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "152-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10247,
+   "groundFound": 10247,
+   "groundSaid": 12571,
+   "groundRight": 12230,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "153-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "154-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10409,
+   "groundFound": 10409,
+   "groundSaid": 11592,
+   "groundRight": 11592,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "155-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 7383,
+   "groundFound": 7209,
+   "groundSaid": 7864,
+   "groundRight": 7864,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "156-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2743,
+   "groundFound": 2743,
+   "groundSaid": 3062,
+   "groundRight": 2987,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "157-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 13784,
+   "groundFound": 13735,
+   "groundSaid": 14851,
+   "groundRight": 14832,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "158-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5054,
+   "groundFound": 4979,
+   "groundSaid": 5568,
+   "groundRight": 5538,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "159-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10895,
+   "groundFound": 10750,
+   "groundSaid": 12253,
+   "groundRight": 12119,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "160-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10725,
+   "groundFound": 10722,
+   "groundSaid": 12706,
+   "groundRight": 12679,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "161-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6144,
+   "groundFound": 6138,
+   "groundSaid": 7440,
+   "groundRight": 6402,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "162-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2868,
+   "groundFound": 2760,
+   "groundSaid": 4718,
+   "groundRight": 4647,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "163-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9002,
+   "groundFound": 8948,
+   "groundSaid": 9230,
+   "groundRight": 9161,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "164-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     3,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 6,
+   "mixed": [
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 2836,
+   "groundFound": 2836,
+   "groundSaid": 3741,
+   "groundRight": 3718,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "165-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     7,
+     7
+    ],
+    "zigzag": [
+     5,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 17,
+   "found": 15,
+   "mixed": [],
+   "invented": [
+    "zigzag",
+    "zigzag"
+   ],
+   "groundTrue": 9159,
+   "groundFound": 9159,
+   "groundSaid": 9800,
+   "groundRight": 9800,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "166-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6930,
+   "groundFound": 6916,
+   "groundSaid": 8014,
+   "groundRight": 7987,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "167-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "168-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4795,
+   "groundFound": 4749,
+   "groundSaid": 5585,
+   "groundRight": 5552,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "169-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6505,
+   "groundFound": 6505,
+   "groundSaid": 7698,
+   "groundRight": 7669,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "170-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4260,
+   "groundFound": 4240,
+   "groundSaid": 5013,
+   "groundRight": 4958,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "171-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 14,
+   "found": 14,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7663,
+   "groundFound": 7662,
+   "groundSaid": 8319,
+   "groundRight": 8305,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "172-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9062,
+   "groundFound": 9020,
+   "groundSaid": 10121,
+   "groundRight": 10099,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "173-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [
+    "star as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 6729,
+   "groundFound": 6498,
+   "groundSaid": 7792,
+   "groundRight": 7792,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "174-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 1640,
+   "groundFound": 1640,
+   "groundSaid": 2130,
+   "groundRight": 2092,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "175-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2660,
+   "groundFound": 2659,
+   "groundSaid": 3001,
+   "groundRight": 2999,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "176-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5169,
+   "groundFound": 5022,
+   "groundSaid": 7238,
+   "groundRight": 7217,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "177-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     0
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 9,
+   "mixed": [
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 4866,
+   "groundFound": 4857,
+   "groundSaid": 5438,
+   "groundRight": 5438,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "178-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3125,
+   "groundFound": 3125,
+   "groundSaid": 3678,
+   "groundRight": 3669,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "179-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 14,
+   "found": 14,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10826,
+   "groundFound": 10804,
+   "groundSaid": 11554,
+   "groundRight": 11496,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "180-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 16824,
+   "groundFound": 16815,
+   "groundSaid": 18837,
+   "groundRight": 18817,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "181-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "182-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6736,
+   "groundFound": 6736,
+   "groundSaid": 7333,
+   "groundRight": 7202,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "183-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4840,
+   "groundFound": 4566,
+   "groundSaid": 5036,
+   "groundRight": 5036,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "184-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 10,
+   "mixed": [],
+   "invented": [
+    "zigzag",
+    "zigzag"
+   ],
+   "groundTrue": 8123,
+   "groundFound": 8062,
+   "groundSaid": 8628,
+   "groundRight": 8556,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "185-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 7,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 8367,
+   "groundFound": 7896,
+   "groundSaid": 8287,
+   "groundRight": 8140,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "186-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 12,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5144,
+   "groundFound": 5137,
+   "groundSaid": 5997,
+   "groundRight": 5367,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "187-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4824,
+   "groundFound": 4784,
+   "groundSaid": 5175,
+   "groundRight": 5117,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "188-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 17424,
+   "groundFound": 17407,
+   "groundSaid": 19759,
+   "groundRight": 19759,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "189-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8819,
+   "groundFound": 8491,
+   "groundSaid": 9336,
+   "groundRight": 9292,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "190-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5444,
+   "groundFound": 5444,
+   "groundSaid": 7944,
+   "groundRight": 7944,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "191-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5477,
+   "groundFound": 5449,
+   "groundSaid": 6103,
+   "groundRight": 6068,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "192-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 1991,
+   "groundFound": 1991,
+   "groundSaid": 2669,
+   "groundRight": 2669,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "193-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     10,
+     9
+    ],
+    "mushroom": [
+     4,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 18,
+   "found": 16,
+   "mixed": [],
+   "invented": [
+    "star",
+    "zigzag"
+   ],
+   "groundTrue": 8534,
+   "groundFound": 8124,
+   "groundSaid": 8873,
+   "groundRight": 8867,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "194-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10701,
+   "groundFound": 10668,
+   "groundSaid": 12260,
+   "groundRight": 12227,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "195-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "196-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7291,
+   "groundFound": 7291,
+   "groundSaid": 8132,
+   "groundRight": 8132,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "197-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [
+    "mushroom"
+   ],
+   "groundTrue": 4763,
+   "groundFound": 3804,
+   "groundSaid": 5019,
+   "groundRight": 4986,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "198-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 8291,
+   "groundFound": 7721,
+   "groundSaid": 8536,
+   "groundRight": 8499,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "199-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6136,
+   "groundFound": 6130,
+   "groundSaid": 6625,
+   "groundRight": 6544,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "200-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8025,
+   "groundFound": 7980,
+   "groundSaid": 8700,
+   "groundRight": 8610,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "201-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3137,
+   "groundFound": 3135,
+   "groundSaid": 3936,
+   "groundRight": 3894,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "202-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5602,
+   "groundFound": 5578,
+   "groundSaid": 6891,
+   "groundRight": 6891,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "203-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5053,
+   "groundFound": 5053,
+   "groundSaid": 5909,
+   "groundRight": 5909,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "204-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 15,
+   "found": 15,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6494,
+   "groundFound": 6015,
+   "groundSaid": 10247,
+   "groundRight": 10231,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "205-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5280,
+   "groundFound": 5269,
+   "groundSaid": 6206,
+   "groundRight": 6192,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "206-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3549,
+   "groundFound": 3549,
+   "groundSaid": 4092,
+   "groundRight": 4064,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "207-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     4,
+     3
+    ],
+    "zigzag": [
+     2,
+     1
+    ]
+   },
+   "true": 14,
+   "found": 12,
+   "mixed": [],
+   "invented": [
+    "mushroom"
+   ],
+   "groundTrue": 3907,
+   "groundFound": 3785,
+   "groundSaid": 4599,
+   "groundRight": 4525,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "208-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9368,
+   "groundFound": 9368,
+   "groundSaid": 11222,
+   "groundRight": 11213,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "209-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "210-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8996,
+   "groundFound": 8996,
+   "groundSaid": 10152,
+   "groundRight": 10152,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "211-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2021,
+   "groundFound": 2018,
+   "groundSaid": 2456,
+   "groundRight": 2387,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "212-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3976,
+   "groundFound": 3971,
+   "groundSaid": 5033,
+   "groundRight": 5012,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "213-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7675,
+   "groundFound": 7331,
+   "groundSaid": 8657,
+   "groundRight": 8530,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "214-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     4,
+     4
+    ]
+   },
+   "true": 8,
+   "found": 7,
+   "mixed": [
+    "house as star"
+   ],
+   "invented": [],
+   "groundTrue": 8225,
+   "groundFound": 8225,
+   "groundSaid": 8837,
+   "groundRight": 8792,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "215-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9431,
+   "groundFound": 9425,
+   "groundSaid": 11036,
+   "groundRight": 11024,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "216-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3785,
+   "groundFound": 3755,
+   "groundSaid": 4125,
+   "groundRight": 4122,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "217-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10373,
+   "groundFound": 10372,
+   "groundSaid": 11939,
+   "groundRight": 11937,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "218-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 11614,
+   "groundFound": 11590,
+   "groundSaid": 19090,
+   "groundRight": 19060,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "219-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7870,
+   "groundFound": 7862,
+   "groundSaid": 7957,
+   "groundRight": 7954,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "220-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     4,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 10,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 2832,
+   "groundFound": 2832,
+   "groundSaid": 3956,
+   "groundRight": 3947,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "221-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     7,
+     7
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     4,
+     4
+    ]
+   },
+   "true": 16,
+   "found": 16,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 5890,
+   "groundFound": 5859,
+   "groundSaid": 6201,
+   "groundRight": 6188,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "222-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4087,
+   "groundFound": 4009,
+   "groundSaid": 4786,
+   "groundRight": 4748,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "223-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "224-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5628,
+   "groundFound": 5628,
+   "groundSaid": 6340,
+   "groundRight": 6339,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "225-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 12,
+   "found": 12,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7409,
+   "groundFound": 7373,
+   "groundSaid": 8259,
+   "groundRight": 8250,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "226-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7543,
+   "groundFound": 7382,
+   "groundSaid": 8756,
+   "groundRight": 8668,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "227-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 3907,
+   "groundFound": 3907,
+   "groundSaid": 4490,
+   "groundRight": 4490,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "228-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4901,
+   "groundFound": 4897,
+   "groundSaid": 6151,
+   "groundRight": 6146,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "229-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8999,
+   "groundFound": 8981,
+   "groundSaid": 10771,
+   "groundRight": 10716,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "230-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 13689,
+   "groundFound": 13684,
+   "groundSaid": 15226,
+   "groundRight": 15143,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "231-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8051,
+   "groundFound": 8048,
+   "groundSaid": 10307,
+   "groundRight": 10299,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "232-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8774,
+   "groundFound": 8772,
+   "groundSaid": 12170,
+   "groundRight": 12064,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "233-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ]
+   },
+   "true": 3,
+   "found": 3,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5212,
+   "groundFound": 4636,
+   "groundSaid": 4512,
+   "groundRight": 4492,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "234-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     0
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     2,
+     1
+    ],
+    "zigzag": [
+     2,
+     1
+    ],
+    "mushroom": [
+     2,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 3,
+   "mixed": [
+    "house as face",
+    "mushroom as star",
+    "face as mushroom"
+   ],
+   "invented": [
+    "house"
+   ],
+   "groundTrue": 7843,
+   "groundFound": 7835,
+   "groundSaid": 8931,
+   "groundRight": 8905,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "235-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     4,
+     4
+    ]
+   },
+   "true": 16,
+   "found": 16,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 12197,
+   "groundFound": 12189,
+   "groundSaid": 13853,
+   "groundRight": 13837,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "236-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 13429,
+   "groundFound": 13237,
+   "groundSaid": 15253,
+   "groundRight": 15036,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "237-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "238-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9339,
+   "groundFound": 9297,
+   "groundSaid": 9921,
+   "groundRight": 9900,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "239-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 14,
+   "found": 14,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 9152,
+   "groundFound": 9149,
+   "groundSaid": 10775,
+   "groundRight": 10583,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "240-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 12673,
+   "groundFound": 12578,
+   "groundSaid": 14817,
+   "groundRight": 14800,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "241-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     0
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 7,
+   "mixed": [
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 4437,
+   "groundFound": 4320,
+   "groundSaid": 4753,
+   "groundRight": 4739,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "242-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 8968,
+   "groundFound": 7690,
+   "groundSaid": 7568,
+   "groundRight": 7544,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "243-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7266,
+   "groundFound": 7245,
+   "groundSaid": 8098,
+   "groundRight": 7983,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "244-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ]
+   },
+   "true": 11,
+   "found": 11,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5722,
+   "groundFound": 5720,
+   "groundSaid": 6125,
+   "groundRight": 6125,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "245-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     1,
+     0
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 9642,
+   "groundFound": 9636,
+   "groundSaid": 11218,
+   "groundRight": 10982,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "246-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7337,
+   "groundFound": 7337,
+   "groundSaid": 10288,
+   "groundRight": 10249,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "247-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 11,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4944,
+   "groundFound": 4811,
+   "groundSaid": 5790,
+   "groundRight": 5768,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "248-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     0
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 3884,
+   "groundFound": 3884,
+   "groundSaid": 5208,
+   "groundRight": 5208,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "249-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     9,
+     9
+    ],
+    "zigzag": [
+     4,
+     4
+    ],
+    "mushroom": [
+     5,
+     4
+    ]
+   },
+   "true": 20,
+   "found": 19,
+   "mixed": [
+    "mushroom as zigzag"
+   ],
+   "invented": [],
+   "groundTrue": 12540,
+   "groundFound": 12362,
+   "groundSaid": 13077,
+   "groundRight": 12994,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "250-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 5,
+   "found": 5,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 18406,
+   "groundFound": 17777,
+   "groundSaid": 18766,
+   "groundRight": 18758,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "251-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "252-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ],
+    "zigzag": [
+     2,
+     2
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 9864,
+   "groundFound": 9218,
+   "groundSaid": 10043,
+   "groundRight": 10043,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "253-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4989,
+   "groundFound": 4880,
+   "groundSaid": 5414,
+   "groundRight": 5414,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "254-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4408,
+   "groundFound": 4408,
+   "groundSaid": 5100,
+   "groundRight": 5076,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "255-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 5279,
+   "groundFound": 5266,
+   "groundSaid": 6344,
+   "groundRight": 6311,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "256-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 8,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "mushroom"
+   ],
+   "groundTrue": 12384,
+   "groundFound": 10873,
+   "groundSaid": 11719,
+   "groundRight": 11693,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "257-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5505,
+   "groundFound": 5478,
+   "groundSaid": 6590,
+   "groundRight": 6551,
+   "verdict": "different",
+   "right": true
+  },
+  {
+   "file": "258-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5703,
+   "groundFound": 5679,
+   "groundSaid": 6844,
+   "groundRight": 6817,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "259-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 6296,
+   "groundFound": 6296,
+   "groundSaid": 7223,
+   "groundRight": 7217,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "260-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4347,
+   "groundFound": 4343,
+   "groundSaid": 6904,
+   "groundRight": 6904,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "261-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     2
+    ],
+    "zigzag": [
+     3,
+     2
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 10,
+   "found": 8,
+   "mixed": [],
+   "invented": [
+    "zigzag"
+   ],
+   "groundTrue": 11631,
+   "groundFound": 11433,
+   "groundSaid": 12063,
+   "groundRight": 11753,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "262-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     0
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     4
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     2
+    ]
+   },
+   "true": 11,
+   "found": 9,
+   "mixed": [
+    "mushroom as star"
+   ],
+   "invented": [
+    "star",
+    "zigzag"
+   ],
+   "groundTrue": 7657,
+   "groundFound": 7363,
+   "groundSaid": 8562,
+   "groundRight": 8492,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "263-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     7,
+     7
+    ],
+    "zigzag": [
+     6,
+     4
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 18,
+   "found": 16,
+   "mixed": [
+    "zigzag as star"
+   ],
+   "invented": [],
+   "groundTrue": 12901,
+   "groundFound": 12867,
+   "groundSaid": 15153,
+   "groundRight": 14810,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "264-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 10,
+   "found": 10,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4313,
+   "groundFound": 4313,
+   "groundSaid": 5069,
+   "groundRight": 5039,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "265-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  },
+  {
+   "file": "266-tidy",
+   "mood": "tidy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 8916,
+   "groundFound": 8916,
+   "groundSaid": 10016,
+   "groundRight": 10016,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "267-messy",
+   "mood": "messy",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5497,
+   "groundFound": 5497,
+   "groundSaid": 6568,
+   "groundRight": 6542,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "268-touching",
+   "mood": "touching",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     0
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 4,
+   "found": 3,
+   "mixed": [
+    "house as star"
+   ],
+   "invented": [],
+   "groundTrue": 3829,
+   "groundFound": 3829,
+   "groundSaid": 4525,
+   "groundRight": 4486,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "269-lined",
+   "mood": "lined",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 2739,
+   "groundFound": 2739,
+   "groundSaid": 3136,
+   "groundRight": 3101,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "270-grid",
+   "mood": "grid",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     1,
+     1
+    ]
+   },
+   "true": 9,
+   "found": 9,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 11976,
+   "groundFound": 10806,
+   "groundSaid": 12125,
+   "groundRight": 12125,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "271-shadow",
+   "mood": "shadow",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     4,
+     3
+    ],
+    "zigzag": [
+     2,
+     2
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 11,
+   "found": 10,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star"
+   ],
+   "groundTrue": 4900,
+   "groundFound": 4900,
+   "groundSaid": 6386,
+   "groundRight": 6386,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "272-dark",
+   "mood": "dark",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     3,
+     3
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     1,
+     1
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 5366,
+   "groundFound": 5366,
+   "groundSaid": 5923,
+   "groundRight": 5923,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "273-tilt",
+   "mood": "tilt",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 6,
+   "found": 6,
+   "mixed": [],
+   "invented": [
+    "star"
+   ],
+   "groundTrue": 5334,
+   "groundFound": 4701,
+   "groundSaid": 5404,
+   "groundRight": 5402,
+   "verdict": "same",
+   "right": false
+  },
+  {
+   "file": "274-blur",
+   "mood": "blur",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     5,
+     5
+    ]
+   },
+   "true": 7,
+   "found": 7,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 10441,
+   "groundFound": 10441,
+   "groundSaid": 11749,
+   "groundRight": 11749,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "275-pencil",
+   "mood": "pencil",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     2,
+     2
+    ]
+   },
+   "true": 4,
+   "found": 4,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 7253,
+   "groundFound": 7253,
+   "groundSaid": 7963,
+   "groundRight": 7963,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "276-small",
+   "mood": "small",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     6
+    ],
+    "zigzag": [
+     3,
+     3
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 13,
+   "found": 13,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 4256,
+   "groundFound": 4256,
+   "groundSaid": 5247,
+   "groundRight": 5213,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "277-crowded",
+   "mood": "crowded",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     9,
+     9
+    ],
+    "zigzag": [
+     5,
+     5
+    ],
+    "mushroom": [
+     2,
+     2
+    ]
+   },
+   "true": 18,
+   "found": 18,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 11202,
+   "groundFound": 11099,
+   "groundSaid": 12099,
+   "groundRight": 11977,
+   "verdict": "same",
+   "right": true
+  },
+  {
+   "file": "278-doodles",
+   "mood": "doodles",
+   "kinds": {
+    "face": [
+     1,
+     1
+    ],
+    "house": [
+     1,
+     1
+    ],
+    "star": [
+     6,
+     5
+    ],
+    "zigzag": [
+     1,
+     1
+    ],
+    "mushroom": [
+     3,
+     3
+    ]
+   },
+   "true": 12,
+   "found": 11,
+   "mixed": [],
+   "invented": [
+    "star",
+    "star"
+   ],
+   "groundTrue": 4069,
+   "groundFound": 4042,
+   "groundSaid": 4385,
+   "groundRight": 4294,
+   "verdict": "different",
+   "right": false
+  },
+  {
+   "file": "279-blank",
+   "mood": "blank",
+   "kinds": {},
+   "true": 0,
+   "found": 0,
+   "mixed": [],
+   "invented": [],
+   "groundTrue": 0,
+   "groundFound": 0,
+   "groundSaid": 0,
+   "groundRight": 0,
+   "verdict": "",
+   "right": true
+  }
+ ]
+}
