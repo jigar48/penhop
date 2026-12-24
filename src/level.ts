@@ -63,11 +63,68 @@ export function claim(p: Page, box: Box) {
       }
   });
 }
+/** A drawing that touches the ground takes a bite out of the line under it. This gives the line back, but only where there really is ink. */
+export function mend(p: Page, [x0, y0, x1, y1]: Box) {
+  const from = Math.max(1, Math.floor(x0) - 5),
+    to = Math.min(p.w - 2, Math.ceil(x1) + 5),
+    high = Math.max(1, Math.floor(y1 - (y1 - y0) * 0.35 - 4)),
+    low = Math.min(p.h - 3, Math.ceil(y1) + 7);
+  /** The ground nearest to the feet of the drawing. */
+  const top = (x: number) => {
+    let best = -1;
+    for (let y = high; y <= low; y++) if (p.ground[y * p.w + x] && !p.ground[(y - 1) * p.w + x] && (best < 0 || Math.abs(y - y1) < Math.abs(best - y1))) best = y;
+    return best;
+  };
+  const inked = (x: number, y: number, by: number) => {
+    for (let d = by; d >= -by; d--) if (p.shape[(y + d) * p.w + x] && y + d > 0 && y + d < p.h) return y + d;
+    return -1;
+  };
+  const lay = (x: number, y: number) => {
+    for (let t = 0; t < 3; t++) {
+      p.ground[(y + t) * p.w + x] = 255;
+      p.shape[(y + t) * p.w + x] = 0;
+    }
+  };
+  const tops: number[] = [];
+  for (let x = from; x <= to; x++) tops.push(top(x));
+  for (let a = 0; a < tops.length; a++) {
+    if (tops[a]! >= 0) continue;
+    let b = a;
+    while (b < tops.length && tops[b]! < 0) b++;
+    const left = tops[a - 1] ?? -1,
+      right = tops[b] ?? -1,
+      n = b - a;
+    if (left >= 0 && right >= 0) {
+      const at = (k: number) => Math.round(left + ((right - left) * (k + 1)) / (n + 1));
+      let ink = 0;
+      for (let k = 0; k < n; k++) if (inked(from + a + k, at(k), 5) >= 0) ink++;
+      if (ink >= n * 0.5) for (let k = 0; k < n; k++) lay(from + a + k, at(k));
+    } else if (left >= 0 || right >= 0) {
+      // The line ends under the drawing: follow the ink from the side that is known.
+      let y = left >= 0 ? left : right,
+        none = 0;
+      const path: [number, number][] = [];
+      for (let k = 0; k < n && none < 3; k++) {
+        const x = from + (left >= 0 ? a + k : b - 1 - k),
+          f = inked(x, y + 1, 2);
+        if (f < 0) none++;
+        else {
+          none = 0;
+          y = Math.max(y - 1, Math.min(y + 1, f - 1));
+          path.push([x, y]);
+        }
+      }
+      for (const [x, v] of path) lay(x, v);
+    }
+    a = b;
+  }
+}
 /** Marks a drawing the AI missed. */
 export function add(p: Page, box: Box, kind: Kind): Page {
   const q = copy(p),
     t: Thing = { kind, box, sure: 1 };
   claim(q, box);
+  mend(q, box);
   q.things.push(t);
   q.things = single(q.things, t);
   return q;

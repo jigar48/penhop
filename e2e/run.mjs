@@ -1,7 +1,7 @@
 // Tests the finished site in a real browser, including the proof that no photo leaves it.   npm run build && npm run test:browser
 import assert from "node:assert/strict";
 import { devices } from "playwright";
-import { kinds, read, start, visit } from "./recorder.mjs";
+import { kinds, link, read, start, visit } from "./recorder.mjs";
 
 const s = await start(4177),
   errors = [];
@@ -71,22 +71,6 @@ await test("the way it shows really leads home", async () => {
   await mode(p, "show");
   await p.waitForFunction(() => document.body.dataset.mode === "edit", null, { timeout: 40000 });
 });
-await test("a person can win: the shown keys, pressed as a player", async () => {
-  // Plays with real key events, steering by what is on the screen, until home is reached.
-  await p.locator("#go").click();
-  await mode(p, "play");
-  const until = Date.now() + 45000;
-  await p.keyboard.down("ArrowRight");
-  while (Date.now() < until && (await p.evaluate(() => document.body.dataset.mode)) === "play") {
-    await p.keyboard.press("Space", { delay: 30 });
-    await p.waitForTimeout(90);
-  }
-  await p.keyboard.up("ArrowRight");
-  assert.equal(await p.evaluate(() => document.body.dataset.mode), "won");
-  assert.match(await p.locator("#won-text").innerText(), /seconds/);
-  await p.locator("#won-edit").click();
-  await mode(p, "edit");
-});
 await test("a label can be changed, and undone", async () => {
   const before = await kinds(p);
   await p.locator('.mark[data-kind="zigzag"]').click();
@@ -108,26 +92,21 @@ await test("drawings and ledges can be added, and lines rubbed out, by hand", as
       await p.mouse.move(r.x + r.width * x1, r.y + r.height * y1, { steps: 8 });
       await p.mouse.up();
     },
-    n = (await kinds(p)).length;
-  const link = async () => {
-      await p.evaluate(() => navigator.clipboard.writeText(""));
-      await p.locator("#share").click();
-      return (await p.waitForFunction(async () => (await navigator.clipboard.readText()).split("#play=")[1])).jsonValue();
-    },
-    a = await link();
+    n = (await kinds(p)).length,
+    a = await link(p);
   await p.locator('[data-tool="mark"]').click();
   await drag(0.42, 0.08, 0.5, 0.2);
   await p.locator("#choices button", { hasText: "Star" }).click();
   assert.equal((await kinds(p)).length, n + 1);
   await p.locator('[data-tool="ledge"]').click();
   await drag(0.4, 0.62, 0.5, 0.62);
-  const b = await link();
+  const b = await link(p);
   assert.notEqual(a, b);
   await p.locator('[data-tool="erase"]').click();
   await drag(0.4, 0.62, 0.5, 0.62);
-  assert.notEqual(await link(), b);
+  assert.notEqual(await link(p), b);
   for (let i = 0; i < 3; i++) await p.locator("#undo").click();
-  assert.equal(await link(), a);
+  assert.equal(await link(p), a);
 });
 await test("a level that can't be won is noticed and repaired", async () => {
   await fresh(p);
@@ -137,9 +116,7 @@ await test("a level that can't be won is noticed and repaired", async () => {
 });
 await test("a link opens the same level in another browser", async () => {
   const before = await kinds(p);
-  await p.evaluate(() => navigator.clipboard.writeText(""));
-  await p.locator("#share").click();
-  const url = await (await p.waitForFunction(async () => (await navigator.clipboard.readText()) || null)).jsonValue();
+  const url = await link(p);
   assert.ok(url.length < 12000, `${url.length} letters`);
   const d = await context(),
     q = await d.newPage();
@@ -199,6 +176,18 @@ await test("a level drawn on the screen can be played", async () => {
   ]);
   const said = await read(p, () => p.locator("#pad-done").click());
   assert.match(said, /can be won/, `${said} ${await kinds(p)}`);
+});
+await test("walking home with the arrow key wins that level, and it can be played again", async () => {
+  await p.locator("#go").click();
+  await mode(p, "play");
+  await p.keyboard.down("ArrowRight");
+  await mode(p, "won", 20000);
+  await p.keyboard.up("ArrowRight");
+  assert.match(await p.locator("#won-text").innerText(), /seconds, first try/);
+  await p.locator("#replay").click();
+  await mode(p, "play");
+  await p.locator("#stop").click();
+  await mode(p, "edit");
 });
 await test("files that are not photos are explained", async () => {
   await p.setInputFiles("#file", { name: "a.txt", mimeType: "text/plain", buffer: Buffer.from("hello") });

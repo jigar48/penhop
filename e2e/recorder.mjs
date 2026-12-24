@@ -72,3 +72,14 @@ export async function read(p, act, timeout = 60000) {
   return p.locator("#verdict").innerText();
 }
 export const kinds = (p) => p.$$eval(".mark", (l) => l.map((m) => m.dataset.kind).sort());
+/** Presses "Send to a friend" and returns the link it copied. */
+export async function link(p) {
+  await p.evaluate(() => navigator.clipboard.writeText(""));
+  await p.evaluate(() => document.querySelector("#share").click());
+  for (let i = 0; i < 200; i++) {
+    const t = await p.evaluate(() => navigator.clipboard.readText());
+    if (t.includes("#play=")) return t;
+    await p.waitForTimeout(25);
+  }
+  throw new Error("no link was copied");
+}

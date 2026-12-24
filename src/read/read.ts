@@ -1,6 +1,6 @@
 // Asks the AI what each bit of ink is, and turns the answer into a page the game can use. Runs in the browser and in the tests.
 import { LONG } from "../game/physics.ts";
-import { claim, wider } from "../level.ts";
+import { claim, mend, wider } from "../level.ts";
 import { KINDS, type Box, type Page, type Thing } from "../types.ts";
 import { resize, type Even } from "./even.ts";
 
@@ -99,5 +99,6 @@ export async function read(e: Even, run: Run, set = SET): Promise<Page> {
     page.things = page.things.filter((t) => !more.includes(t));
   }
   for (const t of page.things) claim(page, wider(t.box, 4));
+  for (const t of page.things) mend(page, t.box);
   return page;
 }

@@ -47,12 +47,19 @@ export function world(p: Page): World {
     w: p.w,
     h: p.h,
     solid,
-    start: face ? [Math.min(p.w - RULES.half, Math.max(RULES.half, (face[0] + face[2]) / 2)), face[3] - 2] : [RULES.half * 3, RULES.tall * 2],
+    start: face ? stand(solid, p, face) : [RULES.half * 3, RULES.tall * 2],
     home: houses[0]?.box ?? null,
     stars: all("star").map((t) => t.box),
     spikes: all("zigzag").map((t) => inner(t.box, 0.16)),
     springs: all("mushroom").map((t) => t.box),
   };
+}
+/** The hero starts on the line its face touches, also when the face is drawn a little across it. */
+function stand(solid: Uint8Array, p: Page, [x0, y0, x1, y1]: Box): [number, number] {
+  const x = Math.min(p.w - RULES.half, Math.max(RULES.half, (x0 + x1) / 2)),
+    c = Math.round(x);
+  for (let y = Math.max(1, Math.floor(y1 - (y1 - y0) * 0.35)); y < Math.min(p.h, y1); y++) if (solid[y * p.w + c] && !solid[(y - 1) * p.w + c]) return [x, y - 1];
+  return [x, y1 - 2];
 }
 export const born = (w: World): Hero => ({ x: w.start[0], y: w.start[1], vx: 0, vy: 0, on: false, air: 99, through: -1 });
 

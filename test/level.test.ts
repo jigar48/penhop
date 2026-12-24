@@ -1,5 +1,5 @@
 import { expect, test } from "vitest";
-import { add, change, demote, ledges, pack, unpack } from "../src/level.ts";
+import { mend, add, change, demote, ledges, pack, unpack } from "../src/level.ts";
 import { even } from "../src/read/even.ts";
 import { things, type Raw } from "../src/read/read.ts";
 import type { Page } from "../src/types.ts";
@@ -83,4 +83,21 @@ test("two answers for one drawing become one", () => {
   at(4, 41, 40, 1);
   at(1, 90, 60, 2);
   expect(things(raw, 512, 384).map((t) => t.kind)).toEqual(["star", "house"]);
+});
+
+test("a line bitten by the drawing on it is mended, but no ground is made up", () => {
+  const p = blank();
+  line(p, 300, 20, 100);
+  line(p, 300, 100, 140, p.shape);
+  line(p, 300, 140, 300);
+  line(p, 300, 300, 330, p.shape); // the line goes on under a second drawing and ends there
+  mend(p, [95, 250, 145, 302]);
+  mend(p, [295, 250, 350, 302]);
+  for (const x of [105, 120, 135, 305, 325]) expect(p.ground.slice(299 * 640, 304 * 640).some((v, i) => v && i % 640 === x)).toBe(true);
+  expect(p.ground.slice(0, 480 * 640).some((v, i) => v && i % 640 === 345)).toBe(false);
+  const gap = blank();
+  line(gap, 300, 20, 100);
+  line(gap, 300, 140, 300);
+  mend(gap, [95, 250, 145, 302]);
+  expect(gap.ground[301 * 640 + 120]).toBe(0);
 });

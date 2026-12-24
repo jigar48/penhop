@@ -2,6 +2,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright";
 import { preview } from "vite";
+import { link } from "../e2e/recorder.mjs";
 import { unpack } from "../src/level.ts";
 import { score, total } from "./score.ts";
 
@@ -49,10 +50,7 @@ for (const a of list) {
   await p.setInputFiles("#file", `${dir}/${a.file}.jpg`);
   await p.waitForFunction(() => document.body.dataset.mode === "edit" && document.querySelector("#verdict").textContent, null, { timeout: 30000 });
   times.push(Date.now() - t);
-  await p.evaluate(() => navigator.clipboard.writeText(""));
-  await p.evaluate(() => document.querySelector("#share").click());
-  const link = await (await p.waitForFunction(async () => (await navigator.clipboard.readText()).split("#play=")[1], null, { timeout: 20000 })).jsonValue();
-  rows.push(score(await truth(a), await unpack(link)));
+  rows.push(score(await truth(a), await unpack((await link(p)).split("#play=")[1])));
 }
 await browser.close();
 await site.close();
