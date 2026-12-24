@@ -1,0 +1,1 @@
+{ "name": "Penhop", "short_name": "Penhop", "description": "Draw a level on paper, then play it.", "start_url": "./", "display": "standalone", "background_color": "#f3f6ff", "theme_color": "#1d2b7a", "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }] }

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" spellcheck="false">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The browser itself blocks any request to another site. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Penhop: draw a level on paper, then play it</title>
+<meta name="description" content="Draw a game level with a pen, take a photo and play it. Your drawn face is the hero. Free, and the photo never leaves your device.">
+<meta name="theme-color" content="#1d2b7a">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="Penhop">
+<meta property="og:description" content="Draw a level on paper. Take a photo. Play it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jigar48.github.io/penhop/">
+<meta property="og:image" content="https://jigar48.github.io/penhop/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="manifest" href="./site.webmanifest">
+</head>
+<body data-screen="start">
+<a class="skip" href="#main">Skip to the game</a>
+<header>
+  <a class="brand" href="./" aria-label="Penhop, start page"><img src="./icon.svg" alt="" width="36" height="36">Penhop</a>
+  <div class="row"><button id="sound" class="quiet" aria-pressed="true">Sound on</button><button id="stop" class="quiet" hidden>Stop</button><button id="again" class="quiet" hidden>New page</button></div>
+</header>
+<main id="main" tabindex="-1">
+  <section id="intro">
+    <h1>Draw a level on paper. Then play it.</h1>
+    <p>Use a pen and any paper, take a photo, and the face you drew comes to life.</p>
+    <div class="row"><button id="camera" class="big">Take a photo</button><button id="choose">Choose a photo</button><button id="draw">Draw on screen</button></div>
+    <p class="hint">Your photo stays on this device.</p>
+  </section>
+  <p id="problem" role="alert" hidden></p>
+  <section id="play" aria-label="The level">
+    <div id="frame">
+      <canvas id="stage" tabindex="0" role="img" aria-label="The level"></canvas>
+      <div id="marks"></div>
+      <div id="reading" hidden><span></span><p role="status">Reading your page…</p></div>
+      <div id="won" role="dialog" aria-labelledby="won-title" hidden><h2 id="won-title">You made it home!</h2><p id="won-text"></p><div class="row"><button id="replay" class="big">Play again</button><button id="won-share">Send to a friend</button><button id="won-edit">Change the level</button></div></div>
+    </div>
+    <p id="score" role="status"></p>
+    <div id="pads" aria-label="Game buttons"><button data-key="left" aria-label="Left">◀</button><button data-key="right" aria-label="Right">▶</button><button data-key="down" aria-label="Drop down">▼</button><button data-key="jump">Jump</button></div>
+    <div id="panel" hidden>
+      <p id="verdict" role="status"></p>
+      <div class="row"><button id="go" class="big">Play</button><button id="show">Show me the way</button><button id="fix" hidden>Add the missing ledges</button><button id="share">Send to a friend</button></div>
+      <div class="tools" role="group" aria-label="Change the level"><span>Something wrong? Tap a label, or:</span><button data-tool="mark" aria-pressed="false">Mark a drawing</button><button data-tool="ledge" aria-pressed="false">Add a ledge</button><button data-tool="erase" aria-pressed="false">Erase</button><button id="undo" disabled>Undo</button></div>
+      <p id="tool-hint" class="hint" role="status"></p>
+    </div>
+  </section>
+  <section id="try" aria-labelledby="try-title"><h2 id="try-title">No pen nearby? Play one of these</h2><ul id="samples"></ul></section>
+  <section id="how" aria-labelledby="how-title">
+    <h2 id="how-title">What to draw</h2>
+    <ul id="kinds"></ul>
+    <p>Every other line is ground you can stand on. Dark pen on plain paper works best, with the whole page in the photo. A jump reaches about one fifth of the page.</p>
+  </section>
+</main>
+<footer><p>Made by <a href="https://jigar48.github.io/automatewithjigar">Jigar Prajapati</a>. <a href="https://github.com/jigar48/penhop">Code, test results and credits</a>.</p><p id="offline" class="hint"></p></footer>
+<dialog id="pick" aria-labelledby="pick-title"><h2 id="pick-title">What is this?</h2><div id="choices"></div><button data-close>Close</button></dialog>
+<dialog id="pad" aria-labelledby="pad-title"><h2 id="pad-title">Draw your level</h2><p class="hint">Draw a face, a house and some lines. Stars, zigzags and mushrooms make it fun.</p><canvas id="paper" width="1024" height="768" role="img" aria-label="Drawing paper. Use a finger, a pen or the mouse."></canvas><div class="row"><button id="pad-done" class="big">Make it a game</button><button id="pad-undo">Undo</button><button id="pad-clear">Clear</button><button data-close>Close</button></div></dialog>
+<input id="file-camera" type="file" accept="image/*" capture="environment" hidden>
+<input id="file" type="file" accept="image/*" hidden>
+<script type="module" src="/src/app/main.ts"></script>
+</body>
+</html>
